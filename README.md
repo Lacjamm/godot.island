@@ -1,2 +1,2 @@
-# godot.island
+# sky island
 yep
